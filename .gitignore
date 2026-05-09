@@ -1,0 +1,21 @@
+# Rust build artifacts
+/target/
+
+# HostRig portable-mode user data (lives next to the binary, never push)
+/config.toml
+/accounts.toml
+/instances/
+/cache/
+/logs/
+
+# Internal notes (handoff doc for local-only use)
+/CLAUDE.md
+/ISSUES.md
+
+# Editor/OS junk
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4 @@
+title: HostRig
+description: A terminal-GUI Minecraft launcher built in Rust + ratatui.
+theme: jekyll-theme-minimal
+permalink: /:basename:output_ext
